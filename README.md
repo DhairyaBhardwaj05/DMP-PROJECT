@@ -12,7 +12,7 @@ SIMPLE PROJECT FOR DMP PRINT MANAGEMENT
 
 \- Dhairya
 
-\- \[Friend's Name]
+\- \[Saumya]
 
 
 
